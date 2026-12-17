@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.work/
+kit/node_modules/
+kit/.venv/
+skills/zhr-zach-3d-films-style/engine/node_modules
+*.mp4
+*.part.mp4
+seg/
+stills/

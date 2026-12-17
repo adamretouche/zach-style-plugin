@@ -1,0 +1,14 @@
+{
+  "name": "zach-style-plugin",
+  "displayName": "Zach Style Plugin",
+  "version": "1.0.0",
+  "description": "حزمة إنتاج فيديوهات موشن جرافيك وأنيميشن عمودية (9:16) بالكود في 12 ستايلاً سينمائياً وكرتونياً وهندسياً، محسّنة لدعم اللغتين العربية والإنجليزية، مبنية على مشروع claude-animation-skills.",
+  "author": "ZHR (adapted from Artem Novitckii)",
+  "homepage": "https://github.com/artemnovitckii/claude-animation-skills",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "سوّ لي ريل 5 ثواني بستايل ZHR Zach PS2 Style Skill بالعربي",
+    "اعمل لي شرح تفكيك هاتف بستايل ZHR Zach Breakdown Style Skill",
+    "ارسم لي نمو أرباح بستايل ZHR Zach Graph Style Skill بالعربي"
+  ]
+}
