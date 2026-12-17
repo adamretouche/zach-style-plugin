@@ -7,8 +7,17 @@
   "homepage": "https://github.com/artemnovitckii/claude-animation-skills",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "سوّ لي ريل 5 ثواني بستايل ZHR Zach PS2 Style Skill بالعربي",
-    "اعمل لي شرح تفكيك هاتف بستايل ZHR Zach Breakdown Style Skill",
-    "ارسم لي نمو أرباح بستايل ZHR Zach Graph Style Skill بالعربي"
+    "سوّ لي ريل «ماذا لو» 3D كرتوني بستايل Zack D. Films بالعربي",
+    "سوّ لي فيلم إطلاق هادئ بأفق ثابت بستايل Anthropic بالعربي",
+    "اعمل لي فيديو تفكيك جهاز 3D طبقة بطبقة بستايل Breakdown",
+    "سوّ لي فيديو رسوم خطية أبيض وأسود بستايل Dan Koe بالعربي",
+    "ارسم لي رسم بياني متصاعد مع عداد أرقام بستايل Graph بالعربي",
+    "سوّ لي مشهد 3D بستايل PlayStation 1 الكلاسيكي على رصيف محطة",
+    "ارسم لي مسار رحلة على خريطة مدينة 3D بيضاء بستايل Map Route",
+    "سوّ لي فيديو خطوط دقيقة ونقطة تقفز بستايل Minimalistic Graphics",
+    "سوّ لي مشهد مطاردة MISSION PASSED بستايل PlayStation 2 بالعربي",
+    "سوّ لي قصة بعالم مكعبات تفاعلي بستايل Roblox بالعربي",
+    "سوّ لي مشهد محاكاة منزل وأشرطة احتياجات بستايل Sims بالعربي",
+    "سوّ لي ريل شرح كامل بشخصيات Stick-Figure وكابشن بالعربي"
   ]
 }
